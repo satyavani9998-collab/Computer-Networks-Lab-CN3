@@ -1,2 +1,44 @@
-# Computer-Networks-Lab-CN3
-Computer Networks Laboratory – CN3 practical programs and experiments, including networking concepts, socket programming, and Python implementations.
+# Client-to-Client Chat Application
+
+## Project Description
+
+A real-time Client-to-Client Chat Application developed using Python Socket Programming. It enables two clients to communicate and exchange messages through a central server using TCP communication.
+
+## Technologies Used
+
+- Python
+- Socket Programming
+- TCP/IP Protocol
+- Multithreading
+
+## Features
+
+- Real-time message communication
+- Supports two clients
+- Server-based communication
+- Message broadcasting between clients
+- Client connection and disconnection handling
+
+## Project Files
+
+- `chat_server.py` – Server-side program
+- `chat_client.py` – Client-side program
+
+## How to Run
+
+1. Open the project folder in VS Code.
+2. Start the server:
+
+   `python chat_server.py`
+
+3. Open two separate terminals.
+4. Run the client in both terminals:
+
+   `python chat_client.py`
+
+5. Exchange messages between the two clients.
+6. Type `exit` to disconnect from the chat.
+
+## Author
+
+**Satyavani**
